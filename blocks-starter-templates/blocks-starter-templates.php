@@ -1,45 +1,70 @@
 <?php
 /**
- * Plugin Name: Blocks Starter Templates
- * Plugin URI: https://wp-fse.com/
- * Description: Gutenberg starter templates and patterns
- * Version: 1.0.5
- * Author: Blocks WP
- * Author URI: https://blocks-wp.com/
- * License: GPL-2.0+
- * Text Domain: wpst-block-templates
+ * Plugin Name:       Blocks Starter Templates
+ * Plugin URI:        https://wp-fse.com/
+ * Description:       Starter templates and page sections for the block editor. Import a whole website or one section with one click, export and import pages as JSON.
+ * Version:           2.0.0
+ * Author:            Blocks WP
+ * Author URI:        https://wp-fse.com/
+ * Requires at least: 6.7
+ * Requires PHP:      7.4
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:       blocks-starter-templates
+ * Domain Path:       /languages
  *
- * @package Blocks Starter Templates
+ * @package BlocksStarterTemplates
  */
-if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
-if ( class_exists( 'WPST_Block_Templates' ) ) {
-	return;
-}
+defined( 'ABSPATH' ) || exit;
 
-// Set constants.
-if ( ! defined( 'WPST_BLOCK_TEMPLATES_LIBRARY_URL' ) ) {
-	define( 'WPST_BLOCK_TEMPLATES_LIBRARY_URL', apply_filters( 'wpst_block_templates_library_url', 'https://wp-fse.com/' ) );
-}
+define( 'BST_VERSION', '2.0.0' );
+define( 'BST_PATH', plugin_dir_path( __FILE__ ) );
+define( 'BST_URL', plugin_dir_url( __FILE__ ) );
+define( 'BST_FILE', __FILE__ );
 
-define( 'WPST_BLOCK_TEMPLATES_VER', '1.0.5' );
-define( 'WPST_BLOCK_TEMPLATES_FILE', __FILE__ );
-define( 'WPST_BLOCK_TEMPLATES_BASE', plugin_basename( WPST_BLOCK_TEMPLATES_FILE ) );
-define( 'WPST_BLOCK_TEMPLATES_DIR', plugin_dir_path( WPST_BLOCK_TEMPLATES_FILE ) );
-define( 'WPST_BLOCK_TEMPLATES_URI', plugins_url( '/', WPST_BLOCK_TEMPLATES_FILE ) );
+require_once BST_PATH . 'includes/class-bst-plugin.php';
+require_once BST_PATH . 'includes/class-bst-license.php';
+require_once BST_PATH . 'includes/class-bst-library.php';
+require_once BST_PATH . 'includes/class-bst-installer.php';
+require_once BST_PATH . 'includes/class-bst-media.php';
+require_once BST_PATH . 'includes/class-bst-previews.php';
+require_once BST_PATH . 'includes/class-bst-ids.php';
+require_once BST_PATH . 'includes/class-bst-preview.php';
+require_once BST_PATH . 'includes/class-bst-rest.php';
+require_once BST_PATH . 'includes/class-bst-files.php';
+require_once BST_PATH . 'includes/class-bst-editor.php';
+require_once BST_PATH . 'includes/class-bst-canvas.php';
+require_once BST_PATH . 'includes/class-bst-admin.php';
+require_once BST_PATH . 'includes/class-bst-news.php';
+require_once BST_PATH . 'includes/class-bst-remote.php';
 
-require_once WPST_BLOCK_TEMPLATES_DIR . 'classes/class-wpst-block-templates.php';
+// After activation the next admin page is Templates Import (once, see BST_Admin::activation_redirect()).
+register_activation_hook( __FILE__, array( 'BST_Admin', 'activated' ) );
+
+add_action(
+	'init',
+	static function () {
+		load_plugin_textdomain( 'blocks-starter-templates', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+	},
+	0
+);
+
 add_action(
 	'plugins_loaded',
-	function () {
-		// call this only if Gutenberg is active.
-		if ( function_exists( 'register_block_type' ) ) {
-			require_once dirname( __FILE__ ) . '/build/class-blocks-export-import.php';
+	static function () {
+		BST_Plugin::init();
+		BST_Remote::init();
+		BST_REST::init();
+		BST_Previews::init();
+		BST_Files::init();
+		BST_Preview::init();
+		BST_Editor::init();
+		BST_Canvas::init();
 
-			if ( class_exists( '\WPST\GutenbergBlocks\WPST_Block_Templates_Export_Import' ) ) {
-				\WPST\GutenbergBlocks\WPST_Block_Templates_Export_Import::instance();
-			}
+		if ( is_admin() ) {
+			BST_Admin::init();
+			BST_News::init();
 		}
 	}
 );
-
