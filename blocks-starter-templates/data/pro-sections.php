@@ -2849,6 +2849,4686 @@ return array(
 		'added' => '2026-10-29',
 	),
 	array(
+		'name' => 'Copywriter – Header',
+		'file' => 'copywriter-01-01.json',
+		'image' => 'copywriter-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Hero',
+		'file' => 'copywriter-01-02.json',
+		'image' => 'copywriter-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Clients',
+		'file' => 'copywriter-01-03.json',
+		'image' => 'copywriter-01-03.webp',
+		'category' => array(
+			'Clients',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Gallery',
+		'file' => 'copywriter-01-04.json',
+		'image' => 'copywriter-01-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Services',
+		'file' => 'copywriter-01-05.json',
+		'image' => 'copywriter-01-05.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – About',
+		'file' => 'copywriter-01-06.json',
+		'image' => 'copywriter-01-06.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Testimonials',
+		'file' => 'copywriter-01-07.json',
+		'image' => 'copywriter-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Call To Action',
+		'file' => 'copywriter-01-08.json',
+		'image' => 'copywriter-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Footer',
+		'file' => 'copywriter-01-09.json',
+		'image' => 'copywriter-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Page Title',
+		'file' => 'copywriter-01-work-02.json',
+		'image' => 'copywriter-01-work-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/copywriter-work/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Image & Text',
+		'file' => 'copywriter-01-work-03.json',
+		'image' => 'copywriter-01-work-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/copywriter-work/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Image & Text 2',
+		'file' => 'copywriter-01-about-02.json',
+		'image' => 'copywriter-01-about-02.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/copywriter-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Text',
+		'file' => 'copywriter-01-about-03.json',
+		'image' => 'copywriter-01-about-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/copywriter-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Copywriter – Gallery 2',
+		'file' => 'copywriter-01-about-04.json',
+		'image' => 'copywriter-01-about-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/copywriter-01/copywriter-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Header',
+		'file' => 'help-desk-01-01.json',
+		'image' => 'help-desk-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Hero',
+		'file' => 'help-desk-01-02.json',
+		'image' => 'help-desk-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Text',
+		'file' => 'help-desk-01-03.json',
+		'image' => 'help-desk-01-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Statistics',
+		'file' => 'help-desk-01-04.json',
+		'image' => 'help-desk-01-04.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Features',
+		'file' => 'help-desk-01-05.json',
+		'image' => 'help-desk-01-05.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Testimonials',
+		'file' => 'help-desk-01-06.json',
+		'image' => 'help-desk-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Image & Text',
+		'file' => 'help-desk-01-07.json',
+		'image' => 'help-desk-01-07.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Call To Action',
+		'file' => 'help-desk-01-08.json',
+		'image' => 'help-desk-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Footer',
+		'file' => 'help-desk-01-09.json',
+		'image' => 'help-desk-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Page Title',
+		'file' => 'help-desk-01-pricing-02.json',
+		'image' => 'help-desk-01-pricing-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/help-desk-pricing/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Pricing',
+		'file' => 'help-desk-01-pricing-03.json',
+		'image' => 'help-desk-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/help-desk-pricing/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – FAQ',
+		'file' => 'help-desk-01-pricing-04.json',
+		'image' => 'help-desk-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/help-desk-pricing/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Help Desk Software – Image & Text 2',
+		'file' => 'help-desk-01-customers-03.json',
+		'image' => 'help-desk-01-customers-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/help-desk-01/help-desk-customers/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Header',
+		'file' => 'meal-app-01-01.json',
+		'image' => 'meal-app-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Hero',
+		'file' => 'meal-app-01-02.json',
+		'image' => 'meal-app-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Statistics',
+		'file' => 'meal-app-01-03.json',
+		'image' => 'meal-app-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Features',
+		'file' => 'meal-app-01-04.json',
+		'image' => 'meal-app-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Menu',
+		'file' => 'meal-app-01-05.json',
+		'image' => 'meal-app-01-05.webp',
+		'category' => array(
+			'Menu',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Testimonials',
+		'file' => 'meal-app-01-06.json',
+		'image' => 'meal-app-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Image & Text',
+		'file' => 'meal-app-01-07.json',
+		'image' => 'meal-app-01-07.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Footer',
+		'file' => 'meal-app-01-08.json',
+		'image' => 'meal-app-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Page Title',
+		'file' => 'meal-app-01-recipes-02.json',
+		'image' => 'meal-app-01-recipes-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/meal-app-recipes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Image & Text 2',
+		'file' => 'meal-app-01-recipes-03.json',
+		'image' => 'meal-app-01-recipes-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/meal-app-recipes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Image & Text 3',
+		'file' => 'meal-app-01-recipes-04.json',
+		'image' => 'meal-app-01-recipes-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/meal-app-recipes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – Pricing',
+		'file' => 'meal-app-01-pricing-03.json',
+		'image' => 'meal-app-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/meal-app-pricing/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Meal Planner App – FAQ',
+		'file' => 'meal-app-01-pricing-04.json',
+		'image' => 'meal-app-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/meal-app-01/meal-app-pricing/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Header',
+		'file' => 'corporate-01-01.json',
+		'image' => 'corporate-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Hero',
+		'file' => 'corporate-01-02.json',
+		'image' => 'corporate-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Statistics',
+		'file' => 'corporate-01-03.json',
+		'image' => 'corporate-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Services',
+		'file' => 'corporate-01-04.json',
+		'image' => 'corporate-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Image & Text',
+		'file' => 'corporate-01-05.json',
+		'image' => 'corporate-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Text',
+		'file' => 'corporate-01-06.json',
+		'image' => 'corporate-01-06.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Call To Action',
+		'file' => 'corporate-01-07.json',
+		'image' => 'corporate-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Footer',
+		'file' => 'corporate-01-08.json',
+		'image' => 'corporate-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Page Title',
+		'file' => 'corporate-01-about-02.json',
+		'image' => 'corporate-01-about-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – About',
+		'file' => 'corporate-01-about-03.json',
+		'image' => 'corporate-01-about-03.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Team',
+		'file' => 'corporate-01-about-04.json',
+		'image' => 'corporate-01-about-04.webp',
+		'category' => array(
+			'Team',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Statistics 2',
+		'file' => 'corporate-01-about-05.json',
+		'image' => 'corporate-01-about-05.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Contact',
+		'file' => 'corporate-01-contact-03.json',
+		'image' => 'corporate-01-contact-03.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Corporate – Contact 2',
+		'file' => 'corporate-01-contact-04.json',
+		'image' => 'corporate-01-contact-04.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/corporate-01/corporate-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Header',
+		'file' => 'seo-agency-01-01.json',
+		'image' => 'seo-agency-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Hero',
+		'file' => 'seo-agency-01-02.json',
+		'image' => 'seo-agency-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Statistics',
+		'file' => 'seo-agency-01-03.json',
+		'image' => 'seo-agency-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Services',
+		'file' => 'seo-agency-01-04.json',
+		'image' => 'seo-agency-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Image & Text',
+		'file' => 'seo-agency-01-05.json',
+		'image' => 'seo-agency-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Image & Text 2',
+		'file' => 'seo-agency-01-06.json',
+		'image' => 'seo-agency-01-06.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Testimonials',
+		'file' => 'seo-agency-01-07.json',
+		'image' => 'seo-agency-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Call To Action',
+		'file' => 'seo-agency-01-08.json',
+		'image' => 'seo-agency-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Footer',
+		'file' => 'seo-agency-01-09.json',
+		'image' => 'seo-agency-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Page Title',
+		'file' => 'seo-agency-01-services-02.json',
+		'image' => 'seo-agency-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/seo-agency-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Image & Text 3',
+		'file' => 'seo-agency-01-services-03.json',
+		'image' => 'seo-agency-01-services-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/seo-agency-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Pricing',
+		'file' => 'seo-agency-01-services-04.json',
+		'image' => 'seo-agency-01-services-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/seo-agency-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – About',
+		'file' => 'seo-agency-01-about-03.json',
+		'image' => 'seo-agency-01-about-03.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/seo-agency-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'SEO Agency – Team',
+		'file' => 'seo-agency-01-about-04.json',
+		'image' => 'seo-agency-01-about-04.webp',
+		'category' => array(
+			'Team',
+		),
+		'link' => 'https://wp-fse.com/site-pages/seo-agency-01/seo-agency-about/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Header',
+		'file' => 'logistics-01-01.json',
+		'image' => 'logistics-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Hero',
+		'file' => 'logistics-01-02.json',
+		'image' => 'logistics-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Statistics',
+		'file' => 'logistics-01-03.json',
+		'image' => 'logistics-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Services',
+		'file' => 'logistics-01-04.json',
+		'image' => 'logistics-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Image & Text',
+		'file' => 'logistics-01-05.json',
+		'image' => 'logistics-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Text',
+		'file' => 'logistics-01-06.json',
+		'image' => 'logistics-01-06.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Testimonials',
+		'file' => 'logistics-01-07.json',
+		'image' => 'logistics-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Call To Action',
+		'file' => 'logistics-01-08.json',
+		'image' => 'logistics-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Footer',
+		'file' => 'logistics-01-09.json',
+		'image' => 'logistics-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Page Title',
+		'file' => 'logistics-01-services-02.json',
+		'image' => 'logistics-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/logistics-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Image & Text 2',
+		'file' => 'logistics-01-services-03.json',
+		'image' => 'logistics-01-services-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/logistics-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – Contact',
+		'file' => 'logistics-01-contact-03.json',
+		'image' => 'logistics-01-contact-03.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/logistics-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Logistics – FAQ',
+		'file' => 'logistics-01-contact-04.json',
+		'image' => 'logistics-01-contact-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/logistics-01/logistics-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Header',
+		'file' => 'fitness-club-01-01.json',
+		'image' => 'fitness-club-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Hero',
+		'file' => 'fitness-club-01-02.json',
+		'image' => 'fitness-club-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Statistics',
+		'file' => 'fitness-club-01-03.json',
+		'image' => 'fitness-club-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Services',
+		'file' => 'fitness-club-01-04.json',
+		'image' => 'fitness-club-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Image & Text',
+		'file' => 'fitness-club-01-05.json',
+		'image' => 'fitness-club-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Pricing',
+		'file' => 'fitness-club-01-06.json',
+		'image' => 'fitness-club-01-06.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Testimonials',
+		'file' => 'fitness-club-01-07.json',
+		'image' => 'fitness-club-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Call To Action',
+		'file' => 'fitness-club-01-08.json',
+		'image' => 'fitness-club-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Footer',
+		'file' => 'fitness-club-01-09.json',
+		'image' => 'fitness-club-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Page Title',
+		'file' => 'fitness-club-01-classes-02.json',
+		'image' => 'fitness-club-01-classes-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/fitness-club-classes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Schedule',
+		'file' => 'fitness-club-01-classes-03.json',
+		'image' => 'fitness-club-01-classes-03.webp',
+		'category' => array(
+			'Schedule',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/fitness-club-classes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Image & Text 2',
+		'file' => 'fitness-club-01-classes-04.json',
+		'image' => 'fitness-club-01-classes-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/fitness-club-classes/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – Pricing 2',
+		'file' => 'fitness-club-01-membership-03.json',
+		'image' => 'fitness-club-01-membership-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/fitness-club-membership/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Fitness Club – FAQ',
+		'file' => 'fitness-club-01-membership-04.json',
+		'image' => 'fitness-club-01-membership-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/fitness-club-01/fitness-club-membership/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Header',
+		'file' => 'barber-01-01.json',
+		'image' => 'barber-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Hero',
+		'file' => 'barber-01-02.json',
+		'image' => 'barber-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Text',
+		'file' => 'barber-01-03.json',
+		'image' => 'barber-01-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Services',
+		'file' => 'barber-01-04.json',
+		'image' => 'barber-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Gallery',
+		'file' => 'barber-01-05.json',
+		'image' => 'barber-01-05.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Team',
+		'file' => 'barber-01-06.json',
+		'image' => 'barber-01-06.webp',
+		'category' => array(
+			'Team',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Testimonials',
+		'file' => 'barber-01-07.json',
+		'image' => 'barber-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Call To Action',
+		'file' => 'barber-01-08.json',
+		'image' => 'barber-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Footer',
+		'file' => 'barber-01-09.json',
+		'image' => 'barber-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Page Title',
+		'file' => 'barber-01-prices-02.json',
+		'image' => 'barber-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/barber-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Pricing',
+		'file' => 'barber-01-prices-03.json',
+		'image' => 'barber-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/barber-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Call To Action 2',
+		'file' => 'barber-01-prices-04.json',
+		'image' => 'barber-01-prices-04.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/barber-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Barber Studio – Contact',
+		'file' => 'barber-01-contact-02.json',
+		'image' => 'barber-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/barber-01/barber-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Header',
+		'file' => 'electrician-01-01.json',
+		'image' => 'electrician-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Hero',
+		'file' => 'electrician-01-02.json',
+		'image' => 'electrician-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Services',
+		'file' => 'electrician-01-03.json',
+		'image' => 'electrician-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Features',
+		'file' => 'electrician-01-04.json',
+		'image' => 'electrician-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Testimonials',
+		'file' => 'electrician-01-05.json',
+		'image' => 'electrician-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Call To Action',
+		'file' => 'electrician-01-06.json',
+		'image' => 'electrician-01-06.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Footer',
+		'file' => 'electrician-01-07.json',
+		'image' => 'electrician-01-07.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Page Title',
+		'file' => 'electrician-01-services-02.json',
+		'image' => 'electrician-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/electrician-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Image & Text',
+		'file' => 'electrician-01-services-03.json',
+		'image' => 'electrician-01-services-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/electrician-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – Contact',
+		'file' => 'electrician-01-contact-02.json',
+		'image' => 'electrician-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/electrician-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Electrician – FAQ',
+		'file' => 'electrician-01-contact-03.json',
+		'image' => 'electrician-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/electrician-01/electrician-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Header',
+		'file' => 'carpenter-01-01.json',
+		'image' => 'carpenter-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Hero',
+		'file' => 'carpenter-01-02.json',
+		'image' => 'carpenter-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Text',
+		'file' => 'carpenter-01-03.json',
+		'image' => 'carpenter-01-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Gallery',
+		'file' => 'carpenter-01-04.json',
+		'image' => 'carpenter-01-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Features',
+		'file' => 'carpenter-01-05.json',
+		'image' => 'carpenter-01-05.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Testimonials',
+		'file' => 'carpenter-01-06.json',
+		'image' => 'carpenter-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Call To Action',
+		'file' => 'carpenter-01-07.json',
+		'image' => 'carpenter-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Footer',
+		'file' => 'carpenter-01-08.json',
+		'image' => 'carpenter-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Page Title',
+		'file' => 'carpenter-01-services-02.json',
+		'image' => 'carpenter-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/carpenter-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Pricing',
+		'file' => 'carpenter-01-services-03.json',
+		'image' => 'carpenter-01-services-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/carpenter-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Image & Text',
+		'file' => 'carpenter-01-services-04.json',
+		'image' => 'carpenter-01-services-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/carpenter-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Carpenter – Contact',
+		'file' => 'carpenter-01-contact-02.json',
+		'image' => 'carpenter-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/carpenter-01/carpenter-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Header',
+		'file' => 'painter-01-01.json',
+		'image' => 'painter-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Hero',
+		'file' => 'painter-01-02.json',
+		'image' => 'painter-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Services',
+		'file' => 'painter-01-03.json',
+		'image' => 'painter-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Pricing',
+		'file' => 'painter-01-04.json',
+		'image' => 'painter-01-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Testimonials',
+		'file' => 'painter-01-05.json',
+		'image' => 'painter-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Call To Action',
+		'file' => 'painter-01-06.json',
+		'image' => 'painter-01-06.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Footer',
+		'file' => 'painter-01-07.json',
+		'image' => 'painter-01-07.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Page Title',
+		'file' => 'painter-01-gallery-02.json',
+		'image' => 'painter-01-gallery-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/painter-gallery/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Gallery',
+		'file' => 'painter-01-gallery-03.json',
+		'image' => 'painter-01-gallery-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/painter-gallery/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – Contact',
+		'file' => 'painter-01-contact-02.json',
+		'image' => 'painter-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/painter-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Painter – FAQ',
+		'file' => 'painter-01-contact-03.json',
+		'image' => 'painter-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/painter-01/painter-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Header',
+		'file' => 'roofer-01-01.json',
+		'image' => 'roofer-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Hero',
+		'file' => 'roofer-01-02.json',
+		'image' => 'roofer-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Statistics',
+		'file' => 'roofer-01-03.json',
+		'image' => 'roofer-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Services',
+		'file' => 'roofer-01-04.json',
+		'image' => 'roofer-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Gallery',
+		'file' => 'roofer-01-05.json',
+		'image' => 'roofer-01-05.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Testimonials',
+		'file' => 'roofer-01-06.json',
+		'image' => 'roofer-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Call To Action',
+		'file' => 'roofer-01-07.json',
+		'image' => 'roofer-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Footer',
+		'file' => 'roofer-01-08.json',
+		'image' => 'roofer-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Page Title',
+		'file' => 'roofer-01-services-02.json',
+		'image' => 'roofer-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/roofer-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Image & Text',
+		'file' => 'roofer-01-services-03.json',
+		'image' => 'roofer-01-services-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/roofer-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – Contact',
+		'file' => 'roofer-01-contact-02.json',
+		'image' => 'roofer-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/roofer-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Roofer – FAQ',
+		'file' => 'roofer-01-contact-03.json',
+		'image' => 'roofer-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/roofer-01/roofer-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Header',
+		'file' => 'handyman-01-01.json',
+		'image' => 'handyman-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Hero',
+		'file' => 'handyman-01-02.json',
+		'image' => 'handyman-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Services',
+		'file' => 'handyman-01-03.json',
+		'image' => 'handyman-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – About',
+		'file' => 'handyman-01-04.json',
+		'image' => 'handyman-01-04.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Testimonials',
+		'file' => 'handyman-01-05.json',
+		'image' => 'handyman-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Call To Action',
+		'file' => 'handyman-01-06.json',
+		'image' => 'handyman-01-06.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Footer',
+		'file' => 'handyman-01-07.json',
+		'image' => 'handyman-01-07.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Page Title',
+		'file' => 'handyman-01-prices-02.json',
+		'image' => 'handyman-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/handyman-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Pricing',
+		'file' => 'handyman-01-prices-03.json',
+		'image' => 'handyman-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/handyman-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Image & Text',
+		'file' => 'handyman-01-prices-04.json',
+		'image' => 'handyman-01-prices-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/handyman-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Handyman – Contact',
+		'file' => 'handyman-01-contact-02.json',
+		'image' => 'handyman-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/handyman-01/handyman-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Header',
+		'file' => 'removals-01-01.json',
+		'image' => 'removals-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Hero',
+		'file' => 'removals-01-02.json',
+		'image' => 'removals-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Services',
+		'file' => 'removals-01-03.json',
+		'image' => 'removals-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Features',
+		'file' => 'removals-01-04.json',
+		'image' => 'removals-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Testimonials',
+		'file' => 'removals-01-05.json',
+		'image' => 'removals-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Call To Action',
+		'file' => 'removals-01-06.json',
+		'image' => 'removals-01-06.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Footer',
+		'file' => 'removals-01-07.json',
+		'image' => 'removals-01-07.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Page Title',
+		'file' => 'removals-01-prices-02.json',
+		'image' => 'removals-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/removals-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Pricing',
+		'file' => 'removals-01-prices-03.json',
+		'image' => 'removals-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/removals-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – FAQ',
+		'file' => 'removals-01-prices-04.json',
+		'image' => 'removals-01-prices-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/removals-prices/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Removals – Contact',
+		'file' => 'removals-01-contact-02.json',
+		'image' => 'removals-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/removals-01/removals-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Car Repair – Header',
+		'file' => 'car-repair-01-01.json',
+		'image' => 'car-repair-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Hero',
+		'file' => 'car-repair-01-02.json',
+		'image' => 'car-repair-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – About',
+		'file' => 'car-repair-01-03.json',
+		'image' => 'car-repair-01-03.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Services',
+		'file' => 'car-repair-01-04.json',
+		'image' => 'car-repair-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Testimonials',
+		'file' => 'car-repair-01-05.json',
+		'image' => 'car-repair-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Call To Action',
+		'file' => 'car-repair-01-06.json',
+		'image' => 'car-repair-01-06.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Footer',
+		'file' => 'car-repair-01-07.json',
+		'image' => 'car-repair-01-07.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Page Title',
+		'file' => 'car-repair-01-services-02.json',
+		'image' => 'car-repair-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/car-repair-services/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Pricing',
+		'file' => 'car-repair-01-services-03.json',
+		'image' => 'car-repair-01-services-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/car-repair-services/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Image & Text',
+		'file' => 'car-repair-01-services-04.json',
+		'image' => 'car-repair-01-services-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/car-repair-services/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – Contact',
+		'file' => 'car-repair-01-contact-02.json',
+		'image' => 'car-repair-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/car-repair-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Car Repair – FAQ',
+		'file' => 'car-repair-01-contact-03.json',
+		'image' => 'car-repair-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/car-repair-01/car-repair-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Header',
+		'file' => 'locksmith-01-01.json',
+		'image' => 'locksmith-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Hero',
+		'file' => 'locksmith-01-02.json',
+		'image' => 'locksmith-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Gallery',
+		'file' => 'locksmith-01-03.json',
+		'image' => 'locksmith-01-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Services',
+		'file' => 'locksmith-01-04.json',
+		'image' => 'locksmith-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – About',
+		'file' => 'locksmith-01-05.json',
+		'image' => 'locksmith-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Testimonials',
+		'file' => 'locksmith-01-06.json',
+		'image' => 'locksmith-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Call To Action',
+		'file' => 'locksmith-01-07.json',
+		'image' => 'locksmith-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Footer',
+		'file' => 'locksmith-01-08.json',
+		'image' => 'locksmith-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Page Title',
+		'file' => 'locksmith-01-prices-02.json',
+		'image' => 'locksmith-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/locksmith-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Pricing',
+		'file' => 'locksmith-01-prices-03.json',
+		'image' => 'locksmith-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/locksmith-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Pricing 2',
+		'file' => 'locksmith-01-prices-04.json',
+		'image' => 'locksmith-01-prices-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/locksmith-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Contact',
+		'file' => 'locksmith-01-contact-02.json',
+		'image' => 'locksmith-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/locksmith-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Locksmith – Contact 2',
+		'file' => 'locksmith-01-contact-03.json',
+		'image' => 'locksmith-01-contact-03.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/locksmith-01/locksmith-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Header',
+		'file' => 'driving-school-01-01.json',
+		'image' => 'driving-school-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Hero',
+		'file' => 'driving-school-01-02.json',
+		'image' => 'driving-school-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Statistics',
+		'file' => 'driving-school-01-03.json',
+		'image' => 'driving-school-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Services',
+		'file' => 'driving-school-01-04.json',
+		'image' => 'driving-school-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Pricing',
+		'file' => 'driving-school-01-05.json',
+		'image' => 'driving-school-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Testimonials',
+		'file' => 'driving-school-01-06.json',
+		'image' => 'driving-school-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Call To Action',
+		'file' => 'driving-school-01-07.json',
+		'image' => 'driving-school-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Footer',
+		'file' => 'driving-school-01-08.json',
+		'image' => 'driving-school-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Page Title',
+		'file' => 'driving-school-01-lessons-02.json',
+		'image' => 'driving-school-01-lessons-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/driving-school-lessons/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Pricing 2',
+		'file' => 'driving-school-01-lessons-03.json',
+		'image' => 'driving-school-01-lessons-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/driving-school-lessons/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Services 2',
+		'file' => 'driving-school-01-lessons-04.json',
+		'image' => 'driving-school-01-lessons-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/driving-school-lessons/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – FAQ',
+		'file' => 'driving-school-01-lessons-05.json',
+		'image' => 'driving-school-01-lessons-05.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/driving-school-lessons/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Driving School – Contact',
+		'file' => 'driving-school-01-contact-02.json',
+		'image' => 'driving-school-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/driving-school-01/driving-school-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Header',
+		'file' => 'bakery-01-01.json',
+		'image' => 'bakery-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Hero',
+		'file' => 'bakery-01-02.json',
+		'image' => 'bakery-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Text',
+		'file' => 'bakery-01-03.json',
+		'image' => 'bakery-01-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Menu',
+		'file' => 'bakery-01-04.json',
+		'image' => 'bakery-01-04.webp',
+		'category' => array(
+			'Menu',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – About',
+		'file' => 'bakery-01-05.json',
+		'image' => 'bakery-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Services',
+		'file' => 'bakery-01-06.json',
+		'image' => 'bakery-01-06.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Testimonials',
+		'file' => 'bakery-01-07.json',
+		'image' => 'bakery-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Footer',
+		'file' => 'bakery-01-08.json',
+		'image' => 'bakery-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Page Title',
+		'file' => 'bakery-01-menu-02.json',
+		'image' => 'bakery-01-menu-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/bakery-menu/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Menu 2',
+		'file' => 'bakery-01-menu-03.json',
+		'image' => 'bakery-01-menu-03.webp',
+		'category' => array(
+			'Menu',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/bakery-menu/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Gallery',
+		'file' => 'bakery-01-menu-04.json',
+		'image' => 'bakery-01-menu-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/bakery-menu/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – Contact',
+		'file' => 'bakery-01-visit-02.json',
+		'image' => 'bakery-01-visit-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/bakery-visit/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Bakery – FAQ',
+		'file' => 'bakery-01-visit-03.json',
+		'image' => 'bakery-01-visit-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bakery-01/bakery-visit/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Header',
+		'file' => 'florist-01-01.json',
+		'image' => 'florist-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Hero',
+		'file' => 'florist-01-02.json',
+		'image' => 'florist-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Gallery',
+		'file' => 'florist-01-03.json',
+		'image' => 'florist-01-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Services',
+		'file' => 'florist-01-04.json',
+		'image' => 'florist-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Pricing',
+		'file' => 'florist-01-05.json',
+		'image' => 'florist-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – About',
+		'file' => 'florist-01-06.json',
+		'image' => 'florist-01-06.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Testimonials',
+		'file' => 'florist-01-07.json',
+		'image' => 'florist-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Call To Action',
+		'file' => 'florist-01-08.json',
+		'image' => 'florist-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Footer',
+		'file' => 'florist-01-09.json',
+		'image' => 'florist-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Page Title',
+		'file' => 'florist-01-weddings-02.json',
+		'image' => 'florist-01-weddings-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/florist-weddings/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Services 2',
+		'file' => 'florist-01-weddings-03.json',
+		'image' => 'florist-01-weddings-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/florist-weddings/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – FAQ',
+		'file' => 'florist-01-weddings-04.json',
+		'image' => 'florist-01-weddings-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/florist-weddings/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Florist – Contact',
+		'file' => 'florist-01-contact-02.json',
+		'image' => 'florist-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/florist-01/florist-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Header',
+		'file' => 'physio-01-01.json',
+		'image' => 'physio-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Hero',
+		'file' => 'physio-01-02.json',
+		'image' => 'physio-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Services',
+		'file' => 'physio-01-03.json',
+		'image' => 'physio-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Features',
+		'file' => 'physio-01-04.json',
+		'image' => 'physio-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Team',
+		'file' => 'physio-01-05.json',
+		'image' => 'physio-01-05.webp',
+		'category' => array(
+			'Team',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Testimonials',
+		'file' => 'physio-01-06.json',
+		'image' => 'physio-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Call To Action',
+		'file' => 'physio-01-07.json',
+		'image' => 'physio-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Footer',
+		'file' => 'physio-01-08.json',
+		'image' => 'physio-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Page Title',
+		'file' => 'physio-01-treatments-02.json',
+		'image' => 'physio-01-treatments-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/physio-treatments/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Pricing',
+		'file' => 'physio-01-treatments-03.json',
+		'image' => 'physio-01-treatments-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/physio-treatments/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Image & Text',
+		'file' => 'physio-01-treatments-04.json',
+		'image' => 'physio-01-treatments-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/physio-treatments/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – Contact',
+		'file' => 'physio-01-contact-02.json',
+		'image' => 'physio-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/physio-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Physiotherapy – FAQ',
+		'file' => 'physio-01-contact-03.json',
+		'image' => 'physio-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/physio-01/physio-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Header',
+		'file' => 'tiler-01-01.json',
+		'image' => 'tiler-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Hero',
+		'file' => 'tiler-01-02.json',
+		'image' => 'tiler-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Services',
+		'file' => 'tiler-01-03.json',
+		'image' => 'tiler-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Pricing',
+		'file' => 'tiler-01-04.json',
+		'image' => 'tiler-01-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – About',
+		'file' => 'tiler-01-05.json',
+		'image' => 'tiler-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Testimonials',
+		'file' => 'tiler-01-06.json',
+		'image' => 'tiler-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Call To Action',
+		'file' => 'tiler-01-07.json',
+		'image' => 'tiler-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Footer',
+		'file' => 'tiler-01-08.json',
+		'image' => 'tiler-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Page Title',
+		'file' => 'tiler-01-projects-02.json',
+		'image' => 'tiler-01-projects-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/tiler-projects/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Gallery',
+		'file' => 'tiler-01-projects-03.json',
+		'image' => 'tiler-01-projects-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/tiler-projects/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – FAQ',
+		'file' => 'tiler-01-projects-04.json',
+		'image' => 'tiler-01-projects-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/tiler-projects/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tiler – Contact',
+		'file' => 'tiler-01-contact-02.json',
+		'image' => 'tiler-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tiler-01/tiler-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Header',
+		'file' => 'tutoring-01-01.json',
+		'image' => 'tutoring-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Hero',
+		'file' => 'tutoring-01-02.json',
+		'image' => 'tutoring-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Statistics',
+		'file' => 'tutoring-01-03.json',
+		'image' => 'tutoring-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Services',
+		'file' => 'tutoring-01-04.json',
+		'image' => 'tutoring-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Services 2',
+		'file' => 'tutoring-01-05.json',
+		'image' => 'tutoring-01-05.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Testimonials',
+		'file' => 'tutoring-01-06.json',
+		'image' => 'tutoring-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Call To Action',
+		'file' => 'tutoring-01-07.json',
+		'image' => 'tutoring-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Footer',
+		'file' => 'tutoring-01-08.json',
+		'image' => 'tutoring-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Page Title',
+		'file' => 'tutoring-01-prices-02.json',
+		'image' => 'tutoring-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/tutoring-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Pricing',
+		'file' => 'tutoring-01-prices-03.json',
+		'image' => 'tutoring-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/tutoring-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Image & Text',
+		'file' => 'tutoring-01-prices-04.json',
+		'image' => 'tutoring-01-prices-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/tutoring-prices/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – Contact',
+		'file' => 'tutoring-01-contact-02.json',
+		'image' => 'tutoring-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/tutoring-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Tutoring – FAQ',
+		'file' => 'tutoring-01-contact-03.json',
+		'image' => 'tutoring-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tutoring-01/tutoring-contact/',
+		'added' => '2026-11-07',
+	),
+	array(
+		'name' => 'Pest Control – Header',
+		'file' => 'pest-control-01-01.json',
+		'image' => 'pest-control-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Hero',
+		'file' => 'pest-control-01-02.json',
+		'image' => 'pest-control-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Services',
+		'file' => 'pest-control-01-03.json',
+		'image' => 'pest-control-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Features',
+		'file' => 'pest-control-01-04.json',
+		'image' => 'pest-control-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Services 2',
+		'file' => 'pest-control-01-05.json',
+		'image' => 'pest-control-01-05.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Testimonials',
+		'file' => 'pest-control-01-06.json',
+		'image' => 'pest-control-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Call To Action',
+		'file' => 'pest-control-01-07.json',
+		'image' => 'pest-control-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Footer',
+		'file' => 'pest-control-01-08.json',
+		'image' => 'pest-control-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Page Title',
+		'file' => 'pest-control-01-prices-02.json',
+		'image' => 'pest-control-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/pest-control-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Pricing',
+		'file' => 'pest-control-01-prices-03.json',
+		'image' => 'pest-control-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/pest-control-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Image & Text',
+		'file' => 'pest-control-01-prices-04.json',
+		'image' => 'pest-control-01-prices-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/pest-control-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – Contact',
+		'file' => 'pest-control-01-contact-02.json',
+		'image' => 'pest-control-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/pest-control-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Pest Control – FAQ',
+		'file' => 'pest-control-01-contact-03.json',
+		'image' => 'pest-control-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/pest-control-01/pest-control-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Header',
+		'file' => 'massage-01-01.json',
+		'image' => 'massage-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Hero',
+		'file' => 'massage-01-02.json',
+		'image' => 'massage-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Pricing',
+		'file' => 'massage-01-03.json',
+		'image' => 'massage-01-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Gallery',
+		'file' => 'massage-01-04.json',
+		'image' => 'massage-01-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – About',
+		'file' => 'massage-01-05.json',
+		'image' => 'massage-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Testimonials',
+		'file' => 'massage-01-06.json',
+		'image' => 'massage-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Call To Action',
+		'file' => 'massage-01-07.json',
+		'image' => 'massage-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Footer',
+		'file' => 'massage-01-08.json',
+		'image' => 'massage-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Page Title',
+		'file' => 'massage-01-treatments-02.json',
+		'image' => 'massage-01-treatments-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/massage-treatments/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Pricing 2',
+		'file' => 'massage-01-treatments-03.json',
+		'image' => 'massage-01-treatments-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/massage-treatments/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Image & Text',
+		'file' => 'massage-01-treatments-04.json',
+		'image' => 'massage-01-treatments-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/massage-treatments/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Massage Therapist – Contact',
+		'file' => 'massage-01-contact-02.json',
+		'image' => 'massage-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/massage-01/massage-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Header',
+		'file' => 'bike-repair-01-01.json',
+		'image' => 'bike-repair-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Hero',
+		'file' => 'bike-repair-01-02.json',
+		'image' => 'bike-repair-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Pricing',
+		'file' => 'bike-repair-01-03.json',
+		'image' => 'bike-repair-01-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Services',
+		'file' => 'bike-repair-01-04.json',
+		'image' => 'bike-repair-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – About',
+		'file' => 'bike-repair-01-05.json',
+		'image' => 'bike-repair-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Testimonials',
+		'file' => 'bike-repair-01-06.json',
+		'image' => 'bike-repair-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Call To Action',
+		'file' => 'bike-repair-01-07.json',
+		'image' => 'bike-repair-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Footer',
+		'file' => 'bike-repair-01-08.json',
+		'image' => 'bike-repair-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Page Title',
+		'file' => 'bike-repair-01-services-02.json',
+		'image' => 'bike-repair-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/bike-repair-services/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Pricing 2',
+		'file' => 'bike-repair-01-services-03.json',
+		'image' => 'bike-repair-01-services-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/bike-repair-services/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Image & Text',
+		'file' => 'bike-repair-01-services-04.json',
+		'image' => 'bike-repair-01-services-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/bike-repair-services/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Bike Repair – Contact',
+		'file' => 'bike-repair-01-contact-02.json',
+		'image' => 'bike-repair-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/bike-repair-01/bike-repair-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Header',
+		'file' => 'catering-01-01.json',
+		'image' => 'catering-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Hero',
+		'file' => 'catering-01-02.json',
+		'image' => 'catering-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Services',
+		'file' => 'catering-01-03.json',
+		'image' => 'catering-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – About',
+		'file' => 'catering-01-04.json',
+		'image' => 'catering-01-04.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Pricing',
+		'file' => 'catering-01-05.json',
+		'image' => 'catering-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Testimonials',
+		'file' => 'catering-01-06.json',
+		'image' => 'catering-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Call To Action',
+		'file' => 'catering-01-07.json',
+		'image' => 'catering-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Footer',
+		'file' => 'catering-01-08.json',
+		'image' => 'catering-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Page Title',
+		'file' => 'catering-01-menus-02.json',
+		'image' => 'catering-01-menus-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/catering-menus/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Pricing 2',
+		'file' => 'catering-01-menus-03.json',
+		'image' => 'catering-01-menus-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/catering-menus/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Gallery',
+		'file' => 'catering-01-menus-04.json',
+		'image' => 'catering-01-menus-04.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/catering-menus/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – Contact',
+		'file' => 'catering-01-contact-02.json',
+		'image' => 'catering-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/catering-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Catering – FAQ',
+		'file' => 'catering-01-contact-03.json',
+		'image' => 'catering-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/catering-01/catering-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Header',
+		'file' => 'shift-scheduling-01-01.json',
+		'image' => 'shift-scheduling-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Hero',
+		'file' => 'shift-scheduling-01-02.json',
+		'image' => 'shift-scheduling-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Gallery',
+		'file' => 'shift-scheduling-01-03.json',
+		'image' => 'shift-scheduling-01-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Clients',
+		'file' => 'shift-scheduling-01-04.json',
+		'image' => 'shift-scheduling-01-04.webp',
+		'category' => array(
+			'Clients',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Features',
+		'file' => 'shift-scheduling-01-05.json',
+		'image' => 'shift-scheduling-01-05.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Features 2',
+		'file' => 'shift-scheduling-01-06.json',
+		'image' => 'shift-scheduling-01-06.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Testimonials',
+		'file' => 'shift-scheduling-01-08.json',
+		'image' => 'shift-scheduling-01-08.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Call To Action',
+		'file' => 'shift-scheduling-01-09.json',
+		'image' => 'shift-scheduling-01-09.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Footer',
+		'file' => 'shift-scheduling-01-10.json',
+		'image' => 'shift-scheduling-01-10.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Page Title',
+		'file' => 'shift-scheduling-01-features-02.json',
+		'image' => 'shift-scheduling-01-features-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/shift-scheduling-features/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Features 3',
+		'file' => 'shift-scheduling-01-features-03.json',
+		'image' => 'shift-scheduling-01-features-03.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/shift-scheduling-features/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – Pricing',
+		'file' => 'shift-scheduling-01-pricing-03.json',
+		'image' => 'shift-scheduling-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/shift-scheduling-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Shift Scheduling SaaS – FAQ',
+		'file' => 'shift-scheduling-01-pricing-04.json',
+		'image' => 'shift-scheduling-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/shift-scheduling-01/shift-scheduling-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Header',
+		'file' => 'accounting-software-01-01.json',
+		'image' => 'accounting-software-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Hero',
+		'file' => 'accounting-software-01-02.json',
+		'image' => 'accounting-software-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Statistics',
+		'file' => 'accounting-software-01-03.json',
+		'image' => 'accounting-software-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Features',
+		'file' => 'accounting-software-01-04.json',
+		'image' => 'accounting-software-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Text',
+		'file' => 'accounting-software-01-05.json',
+		'image' => 'accounting-software-01-05.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Testimonials',
+		'file' => 'accounting-software-01-06.json',
+		'image' => 'accounting-software-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Call To Action',
+		'file' => 'accounting-software-01-07.json',
+		'image' => 'accounting-software-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Footer',
+		'file' => 'accounting-software-01-08.json',
+		'image' => 'accounting-software-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Page Title',
+		'file' => 'accounting-software-01-pricing-02.json',
+		'image' => 'accounting-software-01-pricing-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/accounting-software-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Pricing',
+		'file' => 'accounting-software-01-pricing-03.json',
+		'image' => 'accounting-software-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/accounting-software-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – FAQ',
+		'file' => 'accounting-software-01-pricing-04.json',
+		'image' => 'accounting-software-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/accounting-software-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Accounting Software – Image & Text',
+		'file' => 'accounting-software-01-download-02.json',
+		'image' => 'accounting-software-01-download-02.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/accounting-software-01/accounting-software-download/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Header',
+		'file' => 'booking-app-01-01.json',
+		'image' => 'booking-app-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Hero',
+		'file' => 'booking-app-01-02.json',
+		'image' => 'booking-app-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Text',
+		'file' => 'booking-app-01-03.json',
+		'image' => 'booking-app-01-03.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Services',
+		'file' => 'booking-app-01-04.json',
+		'image' => 'booking-app-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Image & Text',
+		'file' => 'booking-app-01-05.json',
+		'image' => 'booking-app-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Image & Text 2',
+		'file' => 'booking-app-01-06.json',
+		'image' => 'booking-app-01-06.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Testimonials',
+		'file' => 'booking-app-01-07.json',
+		'image' => 'booking-app-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Text 2',
+		'file' => 'booking-app-01-08.json',
+		'image' => 'booking-app-01-08.webp',
+		'category' => array(
+			'Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Footer',
+		'file' => 'booking-app-01-09.json',
+		'image' => 'booking-app-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Page Title',
+		'file' => 'booking-app-01-pricing-02.json',
+		'image' => 'booking-app-01-pricing-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/booking-app-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Pricing',
+		'file' => 'booking-app-01-pricing-03.json',
+		'image' => 'booking-app-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/booking-app-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – FAQ',
+		'file' => 'booking-app-01-pricing-04.json',
+		'image' => 'booking-app-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/booking-app-pricing/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Features',
+		'file' => 'booking-app-01-features-03.json',
+		'image' => 'booking-app-01-features-03.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/booking-app-features/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Booking App – Image & Text 3',
+		'file' => 'booking-app-01-features-04.json',
+		'image' => 'booking-app-01-features-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/booking-app-01/booking-app-features/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Header',
+		'file' => 'energy-startup-01-01.json',
+		'image' => 'energy-startup-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Hero',
+		'file' => 'energy-startup-01-02.json',
+		'image' => 'energy-startup-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Features',
+		'file' => 'energy-startup-01-03.json',
+		'image' => 'energy-startup-01-03.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Features 2',
+		'file' => 'energy-startup-01-04.json',
+		'image' => 'energy-startup-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Image & Text',
+		'file' => 'energy-startup-01-05.json',
+		'image' => 'energy-startup-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Testimonials',
+		'file' => 'energy-startup-01-06.json',
+		'image' => 'energy-startup-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Clients',
+		'file' => 'energy-startup-01-07.json',
+		'image' => 'energy-startup-01-07.webp',
+		'category' => array(
+			'Clients',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Call To Action',
+		'file' => 'energy-startup-01-08.json',
+		'image' => 'energy-startup-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Footer',
+		'file' => 'energy-startup-01-09.json',
+		'image' => 'energy-startup-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Page Title',
+		'file' => 'energy-startup-01-company-02.json',
+		'image' => 'energy-startup-01-company-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/energy-startup-company/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Team',
+		'file' => 'energy-startup-01-company-03.json',
+		'image' => 'energy-startup-01-company-03.webp',
+		'category' => array(
+			'Team',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/energy-startup-company/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Statistics',
+		'file' => 'energy-startup-01-company-04.json',
+		'image' => 'energy-startup-01-company-04.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/energy-startup-company/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – Image & Text 2',
+		'file' => 'energy-startup-01-faq-02.json',
+		'image' => 'energy-startup-01-faq-02.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/energy-startup-faq/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Energy Startup – FAQ',
+		'file' => 'energy-startup-01-faq-03.json',
+		'image' => 'energy-startup-01-faq-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/energy-startup-01/energy-startup-faq/',
+		'added' => '2026-11-09',
+	),
+	array(
+		'name' => 'Heating Engineer – Header',
+		'file' => 'heating-engineer-01-01.json',
+		'image' => 'heating-engineer-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Hero',
+		'file' => 'heating-engineer-01-02.json',
+		'image' => 'heating-engineer-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Services',
+		'file' => 'heating-engineer-01-03.json',
+		'image' => 'heating-engineer-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Features',
+		'file' => 'heating-engineer-01-04.json',
+		'image' => 'heating-engineer-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Pricing',
+		'file' => 'heating-engineer-01-05.json',
+		'image' => 'heating-engineer-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Testimonials',
+		'file' => 'heating-engineer-01-06.json',
+		'image' => 'heating-engineer-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Call To Action',
+		'file' => 'heating-engineer-01-07.json',
+		'image' => 'heating-engineer-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Footer',
+		'file' => 'heating-engineer-01-08.json',
+		'image' => 'heating-engineer-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Page Title',
+		'file' => 'heating-engineer-01-boilers-02.json',
+		'image' => 'heating-engineer-01-boilers-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/heating-engineer-boilers/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Pricing 2',
+		'file' => 'heating-engineer-01-boilers-03.json',
+		'image' => 'heating-engineer-01-boilers-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/heating-engineer-boilers/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Image & Text',
+		'file' => 'heating-engineer-01-boilers-04.json',
+		'image' => 'heating-engineer-01-boilers-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/heating-engineer-boilers/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Heating Engineer – Contact',
+		'file' => 'heating-engineer-01-contact-02.json',
+		'image' => 'heating-engineer-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/heating-engineer-01/heating-engineer-contact/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Header',
+		'file' => 'tailor-01-01.json',
+		'image' => 'tailor-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Hero',
+		'file' => 'tailor-01-02.json',
+		'image' => 'tailor-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Pricing',
+		'file' => 'tailor-01-03.json',
+		'image' => 'tailor-01-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Features',
+		'file' => 'tailor-01-04.json',
+		'image' => 'tailor-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Image & Text',
+		'file' => 'tailor-01-05.json',
+		'image' => 'tailor-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – About',
+		'file' => 'tailor-01-06.json',
+		'image' => 'tailor-01-06.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Call To Action',
+		'file' => 'tailor-01-07.json',
+		'image' => 'tailor-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Footer',
+		'file' => 'tailor-01-08.json',
+		'image' => 'tailor-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Page Title',
+		'file' => 'tailor-01-prices-02.json',
+		'image' => 'tailor-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/tailor-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Pricing 2',
+		'file' => 'tailor-01-prices-03.json',
+		'image' => 'tailor-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/tailor-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Image & Text 2',
+		'file' => 'tailor-01-prices-04.json',
+		'image' => 'tailor-01-prices-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/tailor-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Tailor & Alterations – Contact',
+		'file' => 'tailor-01-visit-02.json',
+		'image' => 'tailor-01-visit-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/tailor-01/tailor-visit/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Header',
+		'file' => 'chimney-sweep-01-01.json',
+		'image' => 'chimney-sweep-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Hero',
+		'file' => 'chimney-sweep-01-02.json',
+		'image' => 'chimney-sweep-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Pricing',
+		'file' => 'chimney-sweep-01-03.json',
+		'image' => 'chimney-sweep-01-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Services',
+		'file' => 'chimney-sweep-01-04.json',
+		'image' => 'chimney-sweep-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Image & Text',
+		'file' => 'chimney-sweep-01-05.json',
+		'image' => 'chimney-sweep-01-05.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – FAQ',
+		'file' => 'chimney-sweep-01-06.json',
+		'image' => 'chimney-sweep-01-06.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Testimonials',
+		'file' => 'chimney-sweep-01-07.json',
+		'image' => 'chimney-sweep-01-07.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Call To Action',
+		'file' => 'chimney-sweep-01-08.json',
+		'image' => 'chimney-sweep-01-08.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Footer',
+		'file' => 'chimney-sweep-01-09.json',
+		'image' => 'chimney-sweep-01-09.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Page Title',
+		'file' => 'chimney-sweep-01-stoves-02.json',
+		'image' => 'chimney-sweep-01-stoves-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/chimney-sweep-stoves/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Pricing 2',
+		'file' => 'chimney-sweep-01-stoves-03.json',
+		'image' => 'chimney-sweep-01-stoves-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/chimney-sweep-stoves/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Image & Text 2',
+		'file' => 'chimney-sweep-01-stoves-04.json',
+		'image' => 'chimney-sweep-01-stoves-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/chimney-sweep-stoves/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Chimney Sweep – Contact',
+		'file' => 'chimney-sweep-01-book-02.json',
+		'image' => 'chimney-sweep-01-book-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/chimney-sweep-01/chimney-sweep-book/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Header',
+		'file' => 'computer-repair-01-01.json',
+		'image' => 'computer-repair-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Hero',
+		'file' => 'computer-repair-01-02.json',
+		'image' => 'computer-repair-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Services',
+		'file' => 'computer-repair-01-03.json',
+		'image' => 'computer-repair-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Features',
+		'file' => 'computer-repair-01-04.json',
+		'image' => 'computer-repair-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – About',
+		'file' => 'computer-repair-01-05.json',
+		'image' => 'computer-repair-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Testimonials',
+		'file' => 'computer-repair-01-06.json',
+		'image' => 'computer-repair-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Call To Action',
+		'file' => 'computer-repair-01-07.json',
+		'image' => 'computer-repair-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Footer',
+		'file' => 'computer-repair-01-08.json',
+		'image' => 'computer-repair-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Page Title',
+		'file' => 'computer-repair-01-prices-02.json',
+		'image' => 'computer-repair-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/computer-repair-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Pricing',
+		'file' => 'computer-repair-01-prices-03.json',
+		'image' => 'computer-repair-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/computer-repair-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – FAQ',
+		'file' => 'computer-repair-01-prices-04.json',
+		'image' => 'computer-repair-01-prices-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/computer-repair-prices/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Computer Repair – Contact',
+		'file' => 'computer-repair-01-book-02.json',
+		'image' => 'computer-repair-01-book-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/computer-repair-01/computer-repair-book/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Header',
+		'file' => 'podcast-01-01.json',
+		'image' => 'podcast-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Hero',
+		'file' => 'podcast-01-02.json',
+		'image' => 'podcast-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Services',
+		'file' => 'podcast-01-03.json',
+		'image' => 'podcast-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Features',
+		'file' => 'podcast-01-04.json',
+		'image' => 'podcast-01-04.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Pricing',
+		'file' => 'podcast-01-05.json',
+		'image' => 'podcast-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Testimonials',
+		'file' => 'podcast-01-06.json',
+		'image' => 'podcast-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Call To Action',
+		'file' => 'podcast-01-07.json',
+		'image' => 'podcast-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Footer',
+		'file' => 'podcast-01-08.json',
+		'image' => 'podcast-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Page Title',
+		'file' => 'podcast-01-pricing-02.json',
+		'image' => 'podcast-01-pricing-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/podcast-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Pricing 2',
+		'file' => 'podcast-01-pricing-03.json',
+		'image' => 'podcast-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/podcast-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – FAQ',
+		'file' => 'podcast-01-pricing-04.json',
+		'image' => 'podcast-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/podcast-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Contact',
+		'file' => 'podcast-01-studio-02.json',
+		'image' => 'podcast-01-studio-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/podcast-studio/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Podcast Producer – Gallery',
+		'file' => 'podcast-01-studio-03.json',
+		'image' => 'podcast-01-studio-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/podcast-01/podcast-studio/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Header',
+		'file' => 'virtual-assistant-01-01.json',
+		'image' => 'virtual-assistant-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Hero',
+		'file' => 'virtual-assistant-01-02.json',
+		'image' => 'virtual-assistant-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Services',
+		'file' => 'virtual-assistant-01-03.json',
+		'image' => 'virtual-assistant-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – About',
+		'file' => 'virtual-assistant-01-04.json',
+		'image' => 'virtual-assistant-01-04.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Pricing',
+		'file' => 'virtual-assistant-01-05.json',
+		'image' => 'virtual-assistant-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Testimonials',
+		'file' => 'virtual-assistant-01-06.json',
+		'image' => 'virtual-assistant-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Call To Action',
+		'file' => 'virtual-assistant-01-07.json',
+		'image' => 'virtual-assistant-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Footer',
+		'file' => 'virtual-assistant-01-08.json',
+		'image' => 'virtual-assistant-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Page Title',
+		'file' => 'virtual-assistant-01-packages-02.json',
+		'image' => 'virtual-assistant-01-packages-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/virtual-assistant-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Pricing 2',
+		'file' => 'virtual-assistant-01-packages-03.json',
+		'image' => 'virtual-assistant-01-packages-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/virtual-assistant-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Schedule',
+		'file' => 'virtual-assistant-01-packages-04.json',
+		'image' => 'virtual-assistant-01-packages-04.webp',
+		'category' => array(
+			'Schedule',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/virtual-assistant-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – FAQ',
+		'file' => 'virtual-assistant-01-packages-05.json',
+		'image' => 'virtual-assistant-01-packages-05.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/virtual-assistant-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Virtual Assistant – Contact',
+		'file' => 'virtual-assistant-01-contact-02.json',
+		'image' => 'virtual-assistant-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/virtual-assistant-01/virtual-assistant-contact/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Header',
+		'file' => 'video-editor-01-01.json',
+		'image' => 'video-editor-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Hero',
+		'file' => 'video-editor-01-02.json',
+		'image' => 'video-editor-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Gallery',
+		'file' => 'video-editor-01-03.json',
+		'image' => 'video-editor-01-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Services',
+		'file' => 'video-editor-01-04.json',
+		'image' => 'video-editor-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Features',
+		'file' => 'video-editor-01-05.json',
+		'image' => 'video-editor-01-05.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Testimonials',
+		'file' => 'video-editor-01-06.json',
+		'image' => 'video-editor-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Call To Action',
+		'file' => 'video-editor-01-07.json',
+		'image' => 'video-editor-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Footer',
+		'file' => 'video-editor-01-08.json',
+		'image' => 'video-editor-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Page Title',
+		'file' => 'video-editor-01-pricing-02.json',
+		'image' => 'video-editor-01-pricing-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/video-editor-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Pricing',
+		'file' => 'video-editor-01-pricing-03.json',
+		'image' => 'video-editor-01-pricing-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/video-editor-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – FAQ',
+		'file' => 'video-editor-01-pricing-04.json',
+		'image' => 'video-editor-01-pricing-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/video-editor-pricing/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Video Editor – Contact',
+		'file' => 'video-editor-01-contact-02.json',
+		'image' => 'video-editor-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/video-editor-01/video-editor-contact/',
+		'added' => '2026-11-10',
+	),
+	array(
 		'name' => 'Surf Shop – Header',
 		'file' => 'surf-shop-01-01.json',
 		'image' => 'surf-shop-01-01.webp',

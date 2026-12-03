@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Blocks Starter Templates
+ * Plugin Name:       Blocks Starter Templates – Block Templates & Patterns
  * Plugin URI:        https://wp-fse.com/
  * Description:       Starter templates and page sections for the block editor. Import a whole website or one section with one click, export and import pages as JSON.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Author:            Blocks WP
  * Author URI:        https://wp-fse.com/
  * Requires at least: 6.7
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BST_VERSION', '2.0.0' );
+define( 'BST_VERSION', '2.0.1' );
 define( 'BST_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BST_URL', plugin_dir_url( __FILE__ ) );
 define( 'BST_FILE', __FILE__ );

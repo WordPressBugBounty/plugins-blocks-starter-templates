@@ -9,6 +9,486 @@ defined( 'ABSPATH' ) || exit;
 
 return array(
 	array(
+		'name' => 'Social Media Manager – Header',
+		'file' => 'social-media-01-01.json',
+		'image' => 'social-media-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Hero',
+		'file' => 'social-media-01-02.json',
+		'image' => 'social-media-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Statistics',
+		'file' => 'social-media-01-03.json',
+		'image' => 'social-media-01-03.webp',
+		'category' => array(
+			'Statistics',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Services',
+		'file' => 'social-media-01-04.json',
+		'image' => 'social-media-01-04.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Pricing',
+		'file' => 'social-media-01-05.json',
+		'image' => 'social-media-01-05.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Testimonials',
+		'file' => 'social-media-01-06.json',
+		'image' => 'social-media-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Call To Action',
+		'file' => 'social-media-01-07.json',
+		'image' => 'social-media-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Footer',
+		'file' => 'social-media-01-08.json',
+		'image' => 'social-media-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Page Title',
+		'file' => 'social-media-01-packages-02.json',
+		'image' => 'social-media-01-packages-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Pricing 2',
+		'file' => 'social-media-01-packages-03.json',
+		'image' => 'social-media-01-packages-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – FAQ',
+		'file' => 'social-media-01-packages-04.json',
+		'image' => 'social-media-01-packages-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-packages/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Social Media Manager – Contact',
+		'file' => 'social-media-01-contact-02.json',
+		'image' => 'social-media-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-contact/',
+		'added' => '2026-11-10',
+	),
+	array(
+		'name' => 'Window Cleaning – Header',
+		'file' => 'window-cleaning-01-01.json',
+		'image' => 'window-cleaning-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Hero',
+		'file' => 'window-cleaning-01-02.json',
+		'image' => 'window-cleaning-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Services',
+		'file' => 'window-cleaning-01-03.json',
+		'image' => 'window-cleaning-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Pricing',
+		'file' => 'window-cleaning-01-04.json',
+		'image' => 'window-cleaning-01-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Features',
+		'file' => 'window-cleaning-01-05.json',
+		'image' => 'window-cleaning-01-05.webp',
+		'category' => array(
+			'Features',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Testimonials',
+		'file' => 'window-cleaning-01-06.json',
+		'image' => 'window-cleaning-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Call To Action',
+		'file' => 'window-cleaning-01-07.json',
+		'image' => 'window-cleaning-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Footer',
+		'file' => 'window-cleaning-01-08.json',
+		'image' => 'window-cleaning-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Page Title',
+		'file' => 'window-cleaning-01-prices-02.json',
+		'image' => 'window-cleaning-01-prices-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Pricing 2',
+		'file' => 'window-cleaning-01-prices-03.json',
+		'image' => 'window-cleaning-01-prices-03.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – FAQ',
+		'file' => 'window-cleaning-01-prices-04.json',
+		'image' => 'window-cleaning-01-prices-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-prices/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Window Cleaning – Contact',
+		'file' => 'window-cleaning-01-contact-02.json',
+		'image' => 'window-cleaning-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-contact/',
+		'added' => '2026-11-08',
+	),
+	array(
+		'name' => 'Plumber – Header',
+		'file' => 'plumber-01-01.json',
+		'image' => 'plumber-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Hero',
+		'file' => 'plumber-01-02.json',
+		'image' => 'plumber-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Services',
+		'file' => 'plumber-01-03.json',
+		'image' => 'plumber-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Image & Text',
+		'file' => 'plumber-01-04.json',
+		'image' => 'plumber-01-04.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Testimonials',
+		'file' => 'plumber-01-05.json',
+		'image' => 'plumber-01-05.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Contact',
+		'file' => 'plumber-01-06.json',
+		'image' => 'plumber-01-06.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Call To Action',
+		'file' => 'plumber-01-07.json',
+		'image' => 'plumber-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Footer',
+		'file' => 'plumber-01-08.json',
+		'image' => 'plumber-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Page Title',
+		'file' => 'plumber-01-services-02.json',
+		'image' => 'plumber-01-services-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Image & Text 2',
+		'file' => 'plumber-01-services-03.json',
+		'image' => 'plumber-01-services-03.webp',
+		'category' => array(
+			'Image & Text',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – FAQ',
+		'file' => 'plumber-01-services-04.json',
+		'image' => 'plumber-01-services-04.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-services/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Plumber – Contact 2',
+		'file' => 'plumber-01-contact-02.json',
+		'image' => 'plumber-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Header',
+		'file' => 'gardener-01-01.json',
+		'image' => 'gardener-01-01.webp',
+		'category' => array(
+			'Header',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Hero',
+		'file' => 'gardener-01-02.json',
+		'image' => 'gardener-01-02.webp',
+		'category' => array(
+			'Hero',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Services',
+		'file' => 'gardener-01-03.json',
+		'image' => 'gardener-01-03.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Pricing',
+		'file' => 'gardener-01-04.json',
+		'image' => 'gardener-01-04.webp',
+		'category' => array(
+			'Pricing',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – About',
+		'file' => 'gardener-01-05.json',
+		'image' => 'gardener-01-05.webp',
+		'category' => array(
+			'About',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Testimonials',
+		'file' => 'gardener-01-06.json',
+		'image' => 'gardener-01-06.webp',
+		'category' => array(
+			'Testimonials',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Call To Action',
+		'file' => 'gardener-01-07.json',
+		'image' => 'gardener-01-07.webp',
+		'category' => array(
+			'Call To Action',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Footer',
+		'file' => 'gardener-01-08.json',
+		'image' => 'gardener-01-08.webp',
+		'category' => array(
+			'Footer',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Page Title',
+		'file' => 'gardener-01-gallery-02.json',
+		'image' => 'gardener-01-gallery-02.webp',
+		'category' => array(
+			'Page Title',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-gallery/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Gallery',
+		'file' => 'gardener-01-gallery-03.json',
+		'image' => 'gardener-01-gallery-03.webp',
+		'category' => array(
+			'Gallery',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-gallery/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – Contact',
+		'file' => 'gardener-01-contact-02.json',
+		'image' => 'gardener-01-contact-02.webp',
+		'category' => array(
+			'Contact',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
+		'name' => 'Gardener – FAQ',
+		'file' => 'gardener-01-contact-03.json',
+		'image' => 'gardener-01-contact-03.webp',
+		'category' => array(
+			'FAQ',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-contact/',
+		'added' => '2026-10-30',
+	),
+	array(
 		'name' => 'Consulting – Header',
 		'file' => 'consulting-01-01.json',
 		'image' => 'consulting-01-01.webp',

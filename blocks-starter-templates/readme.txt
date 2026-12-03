@@ -1,9 +1,9 @@
-=== Blocks Starter Templates ===
+=== Blocks Starter Templates – Block Templates & Patterns ===
 Contributors: theblockswp
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: starter templates, block templates, templates, gutenberg, patterns
@@ -24,7 +24,7 @@ Starter templates and block templates for WordPress. Import a whole website or o
 
 = Starter templates: whole websites =
 
-18 free starter templates with a homepage and pages such as About, Services, Portfolio, Pricing, FAQ or Contact – and new designs keep coming (see below):
+24 free starter templates with a homepage and pages such as About, Services, Portfolio, Pricing, FAQ or Contact – and new designs keep coming (see below):
 
 * Business, consulting, agency, construction and transport websites
 * Landing pages for products, apps, SaaS and webinars
@@ -54,14 +54,14 @@ New templates and sections are published to our library and appear in your templ
 
 = Starter Templates PRO =
 
-[Starter Templates PRO](https://wp-fse.com/starter-templates-pro/) unlocks 45 premium designs and all their sections: business, wedding, photography, restaurants, landing pages and WooCommerce stores, plus every new premium design as it is added. The PRO designs are shown in the free plugin with a lock, so you can see them before you buy.
+[Starter Templates PRO](https://wp-fse.com/starter-templates-pro/) unlocks more than 130 premium designs and all their sections: business, wedding, photography, restaurants, landing pages and WooCommerce stores, plus every new premium design as it is added. The PRO designs are shown in the free plugin with a lock, so you can see them before you buy.
 
 = External service =
 
 The template library on wp-fse.com, our website, is used for:
 
-* **The list of the library** (https://wp-fse.com/wp-json/bst-library/v1/list), loaded at most twice a day (once an hour after a failed attempt) when the plugin needs its lists – the template window, the Templates screen or the notice of new templates in the admin: it adds free templates and sections published after your version of the plugin, the previews of new designs and the current list of PRO templates. The last list is kept, so the plugin works without a connection with the templates it already knows.
-* **Template files** (https://wp-fse.com/wp-json/bst-library/v1/file) of such new free templates, downloaded only when you import or insert one of them. The bundled templates never need the service.
+* **The list of the library**, loaded at most twice a day (once an hour after a failed attempt) when the plugin needs its lists – the template window, the Templates screen or the notice of new templates in the admin: it adds free templates and sections published after your version of the plugin, the previews of new designs and the current list of PRO templates. The last list is kept, so the plugin works without a connection with the templates it already knows.
+* **Template files** of such new free templates, downloaded only when you import or insert one of them. The bundled templates never need the service.
 * **Previews and pictures**: the previews of the templates and sections, and the pictures of a template you import, are loaded from wp-fse.com; on import the pictures are copied into your Media Library.
 
 The requests send the plugin version and your site address (in the user agent, as WordPress does for updates) and the name of the requested file; no other data. [Terms and conditions](https://wp-fse.com/terms-and-conditions/), [privacy policy](https://wp-fse.com/privacy-policy/).
@@ -76,7 +76,7 @@ The requests send the plugin version and your site address (in the user agent, a
 
 = Is it free? =
 
-Yes. The plugin and its 18 starter templates and 192 sections are free, also for client websites. Starter Templates PRO adds premium designs.
+Yes. The plugin and its 24 starter templates and 240 sections are free, also for client websites. Starter Templates PRO adds premium designs.
 
 = Where do I find the templates? =
 
@@ -121,6 +121,11 @@ Version 2.0 is a new library: a faster template window with categories and secti
 7. Starter Templates PRO: premium designs, shown locked in the free plugin
 
 == Changelog ==
+
+= 2.0.1 =
+- Tested with WordPress 7.2
+- New free templates: Translation Agency, Charity, Social Media Manager, Window Cleaning, Plumber and Gardener (24 templates, 240 sections)
+- Fixed: the list of the template library was not saved on servers with a small MySQL packet limit (max_allowed_packet), so new templates could be missing for up to 12 hours; the list is now stored compressed
 
 = 2.0.0 =
 - New template library: templates and sections with categories, search and Free / PRO filters

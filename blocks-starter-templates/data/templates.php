@@ -9,6 +9,204 @@ defined( 'ABSPATH' ) || exit;
 
 return array(
 	array(
+		'name' => 'Translation Agency',
+		'file' => 'translation-agency-01.json',
+		'image' => 'translation-agency-home.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/translation-agency-01/',
+		'added' => '2026-11-11',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'translation-agency-01.json',
+				'image' => 'translation-agency-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/translation-agency-01/',
+			),
+			array(
+				'name' => 'Prices',
+				'file' => 'translation-agency-01-prices.json',
+				'image' => 'translation-agency-prices.webp',
+				'link' => 'https://wp-fse.com/site-pages/translation-agency-01/translation-agency-prices/',
+			),
+			array(
+				'name' => 'Contact',
+				'file' => 'translation-agency-01-contact.json',
+				'image' => 'translation-agency-contact.webp',
+				'link' => 'https://wp-fse.com/site-pages/translation-agency-01/translation-agency-contact/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 1,
+	),
+	array(
+		'name' => 'Charity',
+		'file' => 'charity-01.json',
+		'image' => 'charity-home.webp',
+		'category' => array(
+			'Business',
+		),
+		'link' => 'https://wp-fse.com/site-pages/charity-01/',
+		'added' => '2026-11-11',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'charity-01.json',
+				'image' => 'charity-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/charity-01/',
+			),
+			array(
+				'name' => 'Volunteer',
+				'file' => 'charity-01-volunteer.json',
+				'image' => 'charity-volunteer.webp',
+				'link' => 'https://wp-fse.com/site-pages/charity-01/charity-volunteer/',
+			),
+			array(
+				'name' => 'Donate',
+				'file' => 'charity-01-donate.json',
+				'image' => 'charity-donate.webp',
+				'link' => 'https://wp-fse.com/site-pages/charity-01/charity-donate/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 7,
+	),
+	array(
+		'name' => 'Social Media Manager',
+		'file' => 'social-media-01.json',
+		'image' => 'social-media-home.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+		'added' => '2026-11-10',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'social-media-01.json',
+				'image' => 'social-media-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/social-media-01/',
+			),
+			array(
+				'name' => 'Packages',
+				'file' => 'social-media-01-packages.json',
+				'image' => 'social-media-packages.webp',
+				'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-packages/',
+			),
+			array(
+				'name' => 'Contact',
+				'file' => 'social-media-01-contact.json',
+				'image' => 'social-media-contact.webp',
+				'link' => 'https://wp-fse.com/site-pages/social-media-01/social-media-contact/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 14,
+	),
+	array(
+		'name' => 'Window Cleaning',
+		'file' => 'window-cleaning-01.json',
+		'image' => 'window-cleaning-home.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+		'added' => '2026-11-08',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'window-cleaning-01.json',
+				'image' => 'window-cleaning-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/',
+			),
+			array(
+				'name' => 'Prices',
+				'file' => 'window-cleaning-01-prices.json',
+				'image' => 'window-cleaning-prices.webp',
+				'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-prices/',
+			),
+			array(
+				'name' => 'Contact',
+				'file' => 'window-cleaning-01-contact.json',
+				'image' => 'window-cleaning-contact.webp',
+				'link' => 'https://wp-fse.com/site-pages/window-cleaning-01/window-cleaning-contact/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 20,
+	),
+	array(
+		'name' => 'Plumber',
+		'file' => 'plumber-01.json',
+		'image' => 'plumber-home.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+		'added' => '2026-10-30',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'plumber-01.json',
+				'image' => 'plumber-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/plumber-01/',
+			),
+			array(
+				'name' => 'Services',
+				'file' => 'plumber-01-services.json',
+				'image' => 'plumber-services.webp',
+				'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-services/',
+			),
+			array(
+				'name' => 'Contact',
+				'file' => 'plumber-01-contact.json',
+				'image' => 'plumber-contact.webp',
+				'link' => 'https://wp-fse.com/site-pages/plumber-01/plumber-contact/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 27,
+	),
+	array(
+		'name' => 'Gardener',
+		'file' => 'gardener-01.json',
+		'image' => 'gardener-home.webp',
+		'category' => array(
+			'Services',
+		),
+		'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+		'added' => '2026-10-30',
+		'pages' => array(
+			array(
+				'name' => 'Home',
+				'file' => 'gardener-01.json',
+				'image' => 'gardener-home.webp',
+				'link' => 'https://wp-fse.com/site-pages/gardener-01/',
+			),
+			array(
+				'name' => 'Gallery',
+				'file' => 'gardener-01-gallery.json',
+				'image' => 'gardener-gallery.webp',
+				'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-gallery/',
+			),
+			array(
+				'name' => 'Contact',
+				'file' => 'gardener-01-contact.json',
+				'image' => 'gardener-contact.webp',
+				'link' => 'https://wp-fse.com/site-pages/gardener-01/gardener-contact/',
+			),
+		),
+		'parts' => true,
+		'canvas' => true,
+		'order' => 33,
+	),
+	array(
 		'name' => 'Consulting',
 		'file' => 'consulting-01.json',
 		'image' => 'consulting-home.webp',
@@ -45,7 +243,7 @@ return array(
 		),
 		'parts' => true,
 		'canvas' => true,
-		'order' => 1,
+		'order' => 40,
 	),
 	array(
 		'name' => 'Architecture',
@@ -84,7 +282,7 @@ return array(
 		),
 		'parts' => true,
 		'canvas' => true,
-		'order' => 4,
+		'order' => 46,
 	),
 	array(
 		'name' => 'SaaS Landing',
@@ -117,7 +315,7 @@ return array(
 		),
 		'parts' => true,
 		'canvas' => true,
-		'order' => 8,
+		'order' => 53,
 	),
 	array(
 		'name' => 'Coworking',
@@ -156,7 +354,7 @@ return array(
 		),
 		'parts' => true,
 		'canvas' => true,
-		'order' => 11,
+		'order' => 59,
 	),
 	array(
 		'name' => 'Construction',
@@ -193,7 +391,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/construction-01/construction-portfolio/',
 			),
 		),
-		'order' => 15,
+		'order' => 66,
 	),
 	array(
 		'name' => 'Transportation',
@@ -224,7 +422,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/transportation-01/transportation-portfolio/',
 			),
 		),
-		'order' => 18,
+		'order' => 72,
 	),
 	array(
 		'name' => 'Fitness',
@@ -255,7 +453,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/fitness-01/fitness-faq/',
 			),
 		),
-		'order' => 22,
+		'order' => 79,
 	),
 	array(
 		'name' => 'Restaurant',
@@ -280,7 +478,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/restaurant-01/restaurant-menu/',
 			),
 		),
-		'order' => 25,
+		'order' => 85,
 	),
 	array(
 		'name' => 'Fashion',
@@ -311,7 +509,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/fashion-01/fashion-portfolio/',
 			),
 		),
-		'order' => 29,
+		'order' => 92,
 	),
 	array(
 		'name' => 'Webinar',
@@ -330,7 +528,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/webinar-01/',
 			),
 		),
-		'order' => 32,
+		'order' => 98,
 	),
 	array(
 		'name' => 'Digital Agency',
@@ -368,7 +566,7 @@ return array(
 			),
 		),
 		'parts' => true,
-		'order' => 36,
+		'order' => 105,
 	),
 	array(
 		'name' => 'Landing Page',
@@ -387,7 +585,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/landing-page-01/',
 			),
 		),
-		'order' => 39,
+		'order' => 111,
 	),
 	array(
 		'name' => 'App Landing Page',
@@ -406,7 +604,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/app-landing-page-01/',
 			),
 		),
-		'order' => 43,
+		'order' => 118,
 	),
 	array(
 		'name' => 'Personal Fitness Trainer',
@@ -425,7 +623,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/personal-fitness-trainer-01/',
 			),
 		),
-		'order' => 46,
+		'order' => 124,
 	),
 	array(
 		'name' => 'WooCommerce 6',
@@ -462,7 +660,7 @@ return array(
 				'name' => 'WooCommerce',
 			),
 		),
-		'order' => 50,
+		'order' => 131,
 	),
 	array(
 		'name' => 'WooCommerce 7',
@@ -493,7 +691,7 @@ return array(
 				'name' => 'WooCommerce',
 			),
 		),
-		'order' => 53,
+		'order' => 137,
 	),
 	array(
 		'name' => 'Personal',
@@ -512,7 +710,7 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/personal-01/',
 			),
 		),
-		'order' => 57,
+		'order' => 144,
 	),
 	array(
 		'name' => 'Product Landing Page',
@@ -531,6 +729,6 @@ return array(
 				'link' => 'https://wp-fse.com/site-pages/product-landing-page-01/',
 			),
 		),
-		'order' => 60,
+		'order' => 150,
 	),
 );

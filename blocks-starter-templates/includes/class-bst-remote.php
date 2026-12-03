@@ -71,8 +71,7 @@ class BST_Remote {
 		if ( false !== self::$index && ! $refresh ) {
 			return self::$index;
 		}
-		$last = get_site_option( self::OPTION );
-		$last = is_array( $last ) ? $last : null;
+		$last = self::unpack( get_site_option( self::OPTION ) );
 
 		if ( $refresh || false === get_site_transient( self::CHECK ) ) {
 			// Mark the check first: a slow or missing connection is tried again only an hour later.
@@ -91,12 +90,42 @@ class BST_Remote {
 					'hashes'    => (array) $data['hashes'],
 					'loaded'    => time(),
 				);
-				update_site_option( self::OPTION, $last );
-				set_site_transient( self::CHECK, 1, 12 * HOUR_IN_SECONDS );
+				// The list changes with every load ("loaded"), so false means the database refused it (too big for
+				// max_allowed_packet, …): it is used for this request and loaded again in an hour.
+				if ( update_site_option( self::OPTION, self::pack( $last ) ) ) {
+					set_site_transient( self::CHECK, 1, 12 * HOUR_IN_SECONDS );
+				}
 			}
 		}
 		self::$index = $last;
 		return $last;
+	}
+
+	/**
+	 * The list as stored: compressed JSON (the plain array is over 1 MB, more than max_allowed_packet of some
+	 * servers), or the array where zlib is missing.
+	 *
+	 * @param array $index List.
+	 * @return array|string
+	 */
+	private static function pack( $index ) {
+		$json = function_exists( 'gzdeflate' ) ? wp_json_encode( $index ) : false;
+		$gz   = $json ? gzdeflate( $json, 6 ) : false;
+		return false !== $gz ? 'gz:' . base64_encode( $gz ) : $index; // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- Binary data in an option.
+	}
+
+	/**
+	 * The stored list (also the plain array of version 2.0.0), or null.
+	 *
+	 * @param mixed $value Option value.
+	 * @return array|null
+	 */
+	private static function unpack( $value ) {
+		if ( is_string( $value ) && 0 === strpos( $value, 'gz:' ) && function_exists( 'gzinflate' ) ) {
+			$json  = gzinflate( (string) base64_decode( substr( $value, 3 ) ) ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_decode -- See pack().
+			$value = false !== $json ? json_decode( $json, true ) : null;
+		}
+		return is_array( $value ) ? $value : null;
 	}
 
 	/**
